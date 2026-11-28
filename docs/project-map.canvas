@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {"id":"thesis","type":"text","x":500,"y":-440,"width":1000,"height":220,"color":"6","text":"# Projekt: China's dominance in batteries, solar & EVs – impact on German industry\n\n**Through-line thesis:** Germany depends on China, some sectors far more than others, and Chinese firms respond by localizing production – which changes what \"dependency\" means.\n\n*Rhythm: freeze the question after Round 1 · keep a source log + changelog · every stage must be publishable on its own*"},
+
+    {"id":"gS","type":"group","x":-820,"y":-100,"width":600,"height":1840,"label":"0 · SETUP (week 0)","color":"5"},
+    {"id":"S1","type":"text","x":-800,"y":0,"width":560,"height":200,"text":"## Scope & thesis\n- One sector thread: solar = historical warning, batteries = current case\n- Write 1-sentence thesis + 3 sub-questions\n- Decide target reader: master's committee / employers"},
+    {"id":"S2","type":"text","x":-800,"y":240,"width":560,"height":200,"text":"## Tools\n- Obsidian vault (notes, this canvas)\n- Zotero for sources\n- Python (pandas, matplotlib) **or** Excel pivots\n- Git/GitHub repo for data + scripts"},
+    {"id":"S3","type":"text","x":-800,"y":480,"width":560,"height":200,"text":"## Source log & changelog\n- Table: source · URL · date accessed · what it gives\n- Changelog: what changed each iteration and why\n- Makes the work traceable and credible"},
+    {"id":"S4","type":"text","x":-800,"y":720,"width":560,"height":200,"text":"## Freeze rule\nAfter Round 1 the research question is frozen. New ideas go to a *parking lot* note, not into scope."},
+
+    {"id":"gA","type":"group","x":-20,"y":-100,"width":600,"height":1840,"label":"1 · STAGE 1 – Dependency (Q2: solar imports) · weeks 1–3","color":"1"},
+    {"id":"A1","type":"text","x":0,"y":0,"width":560,"height":200,"text":"## Question\nHow concentrated are German solar imports (modules, cells, wafers, polysilicon) on Chinese suppliers, and how has this changed since 2018?"},
+    {"id":"A2","type":"text","x":0,"y":240,"width":560,"height":220,"text":"## Get data\n- Eurostat Comext, Destatis, UN Comtrade\n- Pick HS/CN8 codes per product stage (verify the codes: PV cells/modules, wafers, polysilicon)\n- *Implementation:* CSV export or API (pandas / `comtradeapicall`-style scripts)\n- Save raw files untouched"},
+    {"id":"A3","type":"text","x":0,"y":500,"width":560,"height":220,"text":"## Clean & compute\n- Share of China per product & year (value + volume)\n- Top-1 share, top-3 share, **HHI**\n- Unit price (value ÷ volume)\n- *Implementation:* pandas groupby, or Excel pivot + formulas"},
+    {"id":"A4","type":"text","x":0,"y":760,"width":560,"height":200,"text":"## Visualize\n- Stacked area: supplier shares over time\n- Line: HHI by product stage\n- Line: unit price vs. China share\n- *Implementation:* matplotlib/Plotly, or feed the dashboard project"},
+    {"id":"A5","type":"text","x":0,"y":1000,"width":560,"height":240,"color":"4","text":"## Interpret ✔ MILESTONE 1\n- Overlay events: EU/US tariffs, price collapse, insolvencies\n- 1-page summary: finding + limits\n- Check: is dependency rising, flat or shifting by stage?\n- **Publishable on its own**"},
+
+    {"id":"gB","type":"group","x":780,"y":-100,"width":600,"height":1840,"label":"2 · STAGE 2 – Exposure (Q3: raw materials → industries) · weeks 4–8","color":"2"},
+    {"id":"B1","type":"text","x":800,"y":0,"width":560,"height":200,"text":"## Question\nWhich German industries are most exposed to Chinese critical raw materials (graphite, rare earths, refined lithium, …)?"},
+    {"id":"B2","type":"text","x":800,"y":240,"width":560,"height":240,"text":"## Define \"exposure\" – BEFORE data\nOptions:\n- import share from China\n- material share of product cost\n- substitutability / alternative suppliers\n- stockpile or recycling coverage\n*Write the method note first, then don't reshape it to fit results.*"},
+    {"id":"B3","type":"text","x":800,"y":520,"width":560,"height":200,"text":"## Select materials\nGraphite · rare earths/magnets · refined lithium · cobalt processing · gallium/germanium · polysilicon (link to Stage 1)"},
+    {"id":"B4","type":"text","x":800,"y":760,"width":560,"height":220,"text":"## Map material → product → industry\n- Sources: EU CRM study, DERA/BGR, USGS, IEA\n- *Implementation:* matrix in Excel (materials × sectors), cells = usage intensity (H/M/L) with source per cell"},
+    {"id":"B5","type":"text","x":800,"y":1020,"width":560,"height":220,"text":"## Score & rank sectors\n- Weighted index from B2 dimensions\n- **Sensitivity check:** rerun with different weights – does the ranking hold?\n- Chart: heatmap + ranked bar"},
+    {"id":"B6","type":"text","x":800,"y":1280,"width":560,"height":200,"color":"3","text":"## Optional scenario\nExport restriction cutting supply by X%: which sectors hit first? State all assumptions openly.\n*Implementation:* simple Excel scenario table"},
+    {"id":"B7","type":"text","x":800,"y":1520,"width":560,"height":200,"color":"4","text":"## ✔ MILESTONE 2\nSector exposure ranking + method note + limits section"},
+
+    {"id":"gC","type":"group","x":1580,"y":-100,"width":600,"height":1840,"label":"3 · STAGE 3 – Response (Q10: Chinese plants in Germany) · weeks 9–12","color":"3"},
+    {"id":"C1","type":"text","x":1600,"y":0,"width":560,"height":200,"text":"## Question\nWhy do Chinese battery makers build plants in Germany instead of just exporting – and does it reduce or merely shift dependency?"},
+    {"id":"C2","type":"text","x":1600,"y":240,"width":560,"height":200,"text":"## Choose ONE deep case\ne.g. CATL in Thuringia (verify current status); optional second case for contrast (a cancelled or delayed project teaches a lot)"},
+    {"id":"C3","type":"text","x":1600,"y":480,"width":560,"height":240,"text":"## Evidence (uses your Mandarin)\n- Company filings & press releases\n- Chinese media / industry bodies (e.g. 36Kr, Caixin, 高工锂电)\n- German local news, state subsidy documents\n- Compare Chinese vs. German framing"},
+    {"id":"C4","type":"text","x":1600,"y":760,"width":560,"height":220,"text":"## Analyze motives\nTariffs · proximity to BMW/Mercedes/VW · subsidies · logistics · local-content rules\n*Implementation:* simple motive matrix, optional OLI/\"why invest abroad\" framework"},
+    {"id":"C5","type":"text","x":1600,"y":1020,"width":560,"height":220,"text":"## Compare with export-only\nRough landed-cost model: build in Germany vs. ship from China (tariff, freight, FX, subsidy).\n*Implementation:* Excel with adjustable inputs"},
+    {"id":"C6","type":"text","x":1600,"y":1280,"width":560,"height":200,"text":"## Link back to Stage 2\nPlant in Germany – but where do the materials still come from? Does localization lower exposure scores?"},
+    {"id":"C7","type":"text","x":1600,"y":1520,"width":560,"height":200,"color":"4","text":"## ✔ MILESTONE 3\nCase study + landed-cost model + conclusion on \"shifted vs. reduced\" dependency"},
+
+    {"id":"gO","type":"group","x":2380,"y":-100,"width":600,"height":1840,"label":"4 · OUTPUT & USE (weeks 12–13)","color":"6"},
+    {"id":"O1","type":"text","x":2400,"y":0,"width":560,"height":220,"text":"## Merge into one document\n1 Intro & thesis · 2 Data & method · 3 Stage 1 · 4 Stage 2 · 5 Stage 3 · 6 Conclusion & limits · Sources\n*Aim: 10–15 pages*"},
+    {"id":"O2","type":"text","x":2400,"y":260,"width":560,"height":200,"text":"## Pressure-test\nSend draft to a professor, supervisor or industry contact: \"Where is this wrong?\" Revise once."},
+    {"id":"O3","type":"text","x":2400,"y":500,"width":560,"height":240,"text":"## Formats\n- PDF policy brief (writing sample for UIBE / SUFE / SJTU)\n- LinkedIn post with 1 chart + 1 finding\n- GitHub repo (data + scripts)\n- CV line under \"Projects\""},
+    {"id":"O4","type":"text","x":2400,"y":780,"width":560,"height":200,"color":"5","text":"## Link to existing dashboard project\nReuse Stage 1/2 data as a sector page in the German–Chinese trade dashboard → two projects reinforce each other."},
+    {"id":"O5","type":"text","x":2400,"y":1020,"width":560,"height":240,"color":"1","text":"## Fallback rule\nIf time runs short: **stop after Stage 2** and ship it. Stage 3 becomes an optional extension. Stage 1 alone is already a finished mini-result."}
+  ],
+  "edges": [
+    {"id":"e0","fromNode":"thesis","fromSide":"left","toNode":"S1","toSide":"top"},
+    {"id":"s1","fromNode":"S1","fromSide":"bottom","toNode":"S2","toSide":"top"},
+    {"id":"s2","fromNode":"S2","fromSide":"bottom","toNode":"S3","toSide":"top"},
+    {"id":"s3","fromNode":"S3","fromSide":"bottom","toNode":"S4","toSide":"top"},
+    {"id":"sa","fromNode":"S4","fromSide":"right","toNode":"A1","toSide":"left"},
+
+    {"id":"a1","fromNode":"A1","fromSide":"bottom","toNode":"A2","toSide":"top"},
+    {"id":"a2","fromNode":"A2","fromSide":"bottom","toNode":"A3","toSide":"top"},
+    {"id":"a3","fromNode":"A3","fromSide":"bottom","toNode":"A4","toSide":"top"},
+    {"id":"a4","fromNode":"A4","fromSide":"bottom","toNode":"A5","toSide":"top"},
+    {"id":"ab","fromNode":"A5","fromSide":"right","toNode":"B1","toSide":"left","label":"same data pipeline"},
+
+    {"id":"b1","fromNode":"B1","fromSide":"bottom","toNode":"B2","toSide":"top"},
+    {"id":"b2","fromNode":"B2","fromSide":"bottom","toNode":"B3","toSide":"top"},
+    {"id":"b3","fromNode":"B3","fromSide":"bottom","toNode":"B4","toSide":"top"},
+    {"id":"b4","fromNode":"B4","fromSide":"bottom","toNode":"B5","toSide":"top"},
+    {"id":"b5","fromNode":"B5","fromSide":"bottom","toNode":"B6","toSide":"top"},
+    {"id":"b6","fromNode":"B6","fromSide":"bottom","toNode":"B7","toSide":"top"},
+    {"id":"bc","fromNode":"B7","fromSide":"right","toNode":"C1","toSide":"left","label":"which sectors? → how do firms respond?"},
+
+    {"id":"c1","fromNode":"C1","fromSide":"bottom","toNode":"C2","toSide":"top"},
+    {"id":"c2","fromNode":"C2","fromSide":"bottom","toNode":"C3","toSide":"top"},
+    {"id":"c3","fromNode":"C3","fromSide":"bottom","toNode":"C4","toSide":"top"},
+    {"id":"c4","fromNode":"C4","fromSide":"bottom","toNode":"C5","toSide":"top"},
+    {"id":"c5","fromNode":"C5","fromSide":"bottom","toNode":"C6","toSide":"top"},
+    {"id":"c6","fromNode":"C6","fromSide":"bottom","toNode":"C7","toSide":"top"},
+    {"id":"co","fromNode":"C7","fromSide":"right","toNode":"O1","toSide":"left"},
+
+    {"id":"o1","fromNode":"O1","fromSide":"bottom","toNode":"O2","toSide":"top"},
+    {"id":"o2","fromNode":"O2","fromSide":"bottom","toNode":"O3","toSide":"top"},
+    {"id":"o3","fromNode":"O3","fromSide":"bottom","toNode":"O4","toSide":"top"},
+    {"id":"o4","fromNode":"O4","fromSide":"bottom","toNode":"O5","toSide":"top"},
+
+    {"id":"fb1","fromNode":"B7","fromSide":"bottom","toNode":"O5","toSide":"left","label":"fallback: ship after Stage 2","color":"1"},
+    {"id":"back","fromNode":"C6","fromSide":"left","toNode":"B5","toSide":"right","label":"feeds back","color":"3"}
+  ]
+}
