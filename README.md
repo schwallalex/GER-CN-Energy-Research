@@ -4,6 +4,8 @@ How far does China's lead in solar and lithium-ion batteries make German industr
 
 Author: Alexander Jia Yang Schwall, Ludwigshafen University of Business and Society, November 2026.
 
+The written brief is in `brief/` ([PDF](brief/Brief_28.11.2026.pdf), [Word](brief/Brief_28.11.2026.docx)).
+
 ## Main findings
 
 - **Counting matters.** For solar modules in 2023, China supplies 25.2 % of German imports by dispatch country (Eurostat) and 85.8 % by country of origin (UN Comtrade). For lithium-ion batteries the figures are 33.2 % and 42–50 %.
@@ -16,6 +18,7 @@ Author: Alexander Jia Yang Schwall, Ludwigshafen University of Business and Soci
 
 | Folder | Content |
 |---|---|
+| `brief/` | The written brief (PDF and Word) |
 | `notebooks/` | Analysis notebooks, numbered in run order |
 | `data/raw/` | Downloads and cached API responses (not edited) |
 | `data/clean/` | Tables produced by the notebooks |
