@@ -1,0 +1,13 @@
+series,year,total_bn_usd,china_pct,hhi,top3
+cells_854142,2022,0.27,83.6,7044,"China 83.6, Netherlands 6.2, Thailand 3.1"
+cells_854142,2023,0.15,79.0,6382,"China 79.0, Netherlands 11.1, USA 3.9"
+cells_854142,2024,0.04,54.5,3345,"China 54.5, USA 12.4, Netherlands 11.9"
+cells_854142,2025,0.03,32.6,1942,"China 32.6, USA 24.5, Italy 12.7"
+modules_854143,2022,4.34,86.3,7488,"China 86.3, Netherlands 5.4, Other Asia, nes 2.3"
+modules_854143,2023,3.87,85.8,7406,"China 85.8, Netherlands 5.5, Viet Nam 2.7"
+modules_854143,2024,2.06,85.6,7390,"China 85.6, Netherlands 7.5, Denmark 1.7"
+modules_854143,2025,1.98,88.2,7808,"China 88.2, Netherlands 5.4, Hungary 1.9"
+pv_combined,2022,4.61,86.1,7460,"China 86.1, Netherlands 5.5, Other Asia, nes 2.2"
+pv_combined,2023,4.03,85.6,7364,"China 85.6, Netherlands 5.7, Viet Nam 2.6"
+pv_combined,2024,2.1,85.1,7298,"China 85.1, Netherlands 7.6, Denmark 1.7"
+pv_combined,2025,2.0,87.5,7685,"China 87.5, Netherlands 5.4, Hungary 1.9"

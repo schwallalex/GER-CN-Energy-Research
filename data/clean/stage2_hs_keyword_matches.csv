@@ -1,0 +1,116 @@
+material,code,desc
+lithium,282520,Lithium oxide and hydroxide
+lithium,283691,Carbonates; lithium carbonate
+lithium,283699,Carbonates; n.e.c. in heading no. 2836 and other than lithium or strontium
+lithium,284530,Lithium enriched in lithium-6 and its compounds
+lithium,290433,"Derivatives of hydrocarbons; lithium perfluorooctane sulphonate, whether or not halogenated"
+lithium,850650,"Cells and batteries; primary, lithium"
+lithium,850680,"Cells and batteries; primary, (other than manganese dioxide, mercuric oxide, silver oxide, lithium or air-zinc)"
+lithium,850760,"Electric accumulators; lithium-ion, including separators, whether or not rectangular (including square)"
+lithium,850780,"Electric accumulators; other than lead-acid, nickel-cadmium, nickel-metal hydride and lithium-ion, including separators, whether or not rectangular (including square)"
+cobalt,260500,Cobalt ores and concentrates
+cobalt,282200,Cobalt oxides and hydroxides; commercial cobalt oxides
+cobalt,282734,-- Of cobalt
+cobalt,291523,-- cobalt acetates
+cobalt,810510,Cobalt mattes and other intermediate products of cobalt metallurgy; unwrought cobalt; waste and scrap; powders
+cobalt,810520,"Cobalt; mattes and other intermediate products of cobalt metallurgy, unwrought cobalt, powders"
+cobalt,810530,Cobalt; waste and scrap
+cobalt,810590,Cobalt; articles n.e.c. in heading no. 8105
+nickel,260400,Nickel ores and concentrates
+nickel,282540,Nickel oxides and hydroxides
+nickel,282735,Chlorides; of nickel
+nickel,282739,"Chlorides; other than of ammonium, calcium, magnesium, aluminium and nickel"
+nickel,283324,Sulphates; of nickel
+nickel,381511,"Catalysts, supported; reaction initiators, reaction accelerators and catalytic preparations, with nickel or nickel compounds as the active substance, n.e.c. or included"
+nickel,381519,"Catalysts, supported; reaction initiators, reaction accelerators and catalytic preparations, with an active substance other than nickel or precious metals or their compounds, n.e.c. or included"
+nickel,720260,Ferro-alloys; ferro-nickel
+nickel,740323,-- Copper-nickel base alloys (cupro-nickel) or copper-nickelzinc base alloys (nickel silver)
+nickel,740722,-- Of copper-nickel base alloys (cupro-nickel) or copper-nickelzinc base alloys (nickel silver)
+nickel,740822,"Copper; wire, of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver)"
+nickel,740829,"Copper; wire, of copper alloys (other than copper-zinc base alloys, copper-nickel base alloys or copper-nickel-zinc base alloys)"
+nickel,740940,"Copper; plates, sheets and strip, of a thickness exceeding 0.15mm, of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver)"
+nickel,740990,"Copper; plates, sheets and strip, of a thickness exceeding 0.15mm, of copper alloys (other than copper-zinc base alloys, copper-tin base alloys, copper-nickel base alloys or copper-nickel-zinc base alloys)"
+nickel,741122,"Copper; tubes and pipes, of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver)"
+nickel,741129,"Copper; tubes and pipes, of copper alloys (other than copper-zinc, copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel-silver))"
+nickel,750110,Nickel; nickel mattes
+nickel,750120,Nickel; oxide sinters and other intermediate products of nickel metallurgy
+nickel,750210,"Nickel; unwrought, not alloyed"
+nickel,750220,"Nickel; unwrought, alloys"
+nickel,750300,Nickel; waste and scrap
+nickel,750400,Nickel; powders and flakes
+nickel,750511,"Nickel; bars, rods and profiles, not alloyed"
+nickel,750512,"Nickel; bars, rods and profiles, of nickel alloys"
+nickel,750521,"Nickel; wire, not alloyed"
+nickel,750522,"Nickel; wire, of nickel alloys"
+nickel,750610,"Nickel; plates, sheets, strip and foil, not alloyed"
+nickel,750620,"Nickel; plates, sheets, strip and foil, of nickel alloys"
+nickel,750711,"Nickel; tubes and pipes, not alloyed"
+nickel,750712,"Nickel; tubes and pipes, of nickel alloys"
+nickel,750720,Nickel; tube and pipe fittings
+nickel,750800,"Articles of nickel, nes"
+nickel,750810,"Nickel; cloth, grill and netting, of nickel wire"
+nickel,750890,Nickel; articles thereof n.e.c. in item no. 7508.1
+nickel,850730,"Electric accumulators; nickel-cadmium, including separators, whether or not rectangular (including square)"
+nickel,850740,"Electric accumulators; nickel-iron, including separators, whether or not rectangular (including square)"
+nickel,850750,"Electric accumulators; nickel-metal hydride, including separators, whether or not rectangular (including square)"
+nickel,850780,"Electric accumulators; other than lead-acid, nickel-cadmium, nickel-metal hydride and lithium-ion, including separators, whether or not rectangular (including square)"
+manganese,260200,"Manganese ores and concentrates, including ferruginous manganese ores and concentrates with a manganese content of 20% or more, calculated on the dry weight"
+manganese,282010,Manganese dioxide
+manganese,282090,Manganese oxides; excluding manganese dioxide
+manganese,720211,"Ferro-alloys; ferro-manganese, containing by weight more than 2% of carbon"
+manganese,720219,"Ferro-alloys; ferro-manganese, containing by weight 2% or less of carbon"
+manganese,720230,Ferro-alloys; ferro-silico-manganese
+manganese,722720,"Steel, alloy; bars and rods, hot-rolled, in irregularly wound coils, of silico-manganese steel"
+manganese,722820,"Steel, alloy; bars and rods, of silico-manganese steel"
+manganese,722920,"Steel, alloy; wire, of silico-manganese steel"
+manganese,722990,"Steel, alloy; wire, of materials other than silico-manganese steel"
+manganese,811100,"Manganese; articles thereof, including waste and scrap"
+manganese,850610,"Cells and batteries; primary, manganese dioxide"
+manganese,850611,Manganese dioxide primary cell/battery volume < 300 c
+manganese,850680,"Cells and batteries; primary, (other than manganese dioxide, mercuric oxide, silver oxide, lithium or air-zinc)"
+graphite,250410,"Graphite; natural, in powder or in flakes"
+graphite,250490,"Graphite; natural, in other forms, excluding powder or flakes"
+graphite,380110,Graphite; artificial
+graphite,380120,Graphite; colloidal or semi-colloidal
+graphite,380190,"Graphite or other carbon based preparations; in the form of pastes, blocks, plates or other semi-manufactures"
+graphite,681510,Stone articles and articles of other mineral substances; non-electrical articles of graphite or other carbon
+graphite,681519,Stone or other mineral substances not elsewhere specified or included; non-electrical articles of graphite or carbon n.e.c. in heading 6815
+graphite,854590,"Carbon; lamp carbons, battery carbons and other articles of graphite or other carbon, with or without metal, of a kind used for electrical purposes"
+rare earths,280530,"Earth-metals, rare; scandium and yttrium, whether or not intermixed or interalloyed"
+rare earths,284690,"Compounds, inorganic or organic (excluding cerium), of rare-earth metals, of yttrium, scandium or of mixtures of these metals"
+rare earths,850511,"Magnets; permanent magnets and articles intended to become permanent magnets after magnetisation, of metal"
+rare earths,850519,"Magnets; permanent magnets and articles intended to become permanent magnets after magnetisation, other than of metal"
+gallium,811292,"Gallium, germanium, indium, niobium (columbium) and vanadium; articles thereof, unwrought, including waste and scrap, powders"
+gallium,811299,"Gallium, germanium, indium, niobium (columbium) and vanadium; articles thereof, other than unwrought including waste and scrap and powders"
+germanium,282560,Germanium oxides and zirconium dioxide
+germanium,811230,- Germanium
+germanium,811292,"Gallium, germanium, indium, niobium (columbium) and vanadium; articles thereof, unwrought, including waste and scrap, powders"
+germanium,811299,"Gallium, germanium, indium, niobium (columbium) and vanadium; articles thereof, other than unwrought including waste and scrap and powders"
+silicon,280461,Silicon; containing by weight not less than 99.99% of silicon
+silicon,280469,Silicon; containing by weight less than 99.99% of silicon
+silicon,281122,Silicon dioxide
+silicon,284920,"Carbides; of silicon, whether or not chemically defined"
+silicon,284990,"Carbides; whether or not chemically defined, other than of calcium or silicon"
+silicon,720221,"Ferro-alloys; ferro-silicon, containing by weight more than 55% of silicon"
+silicon,720229,"Ferro-alloys; ferro-silicon, containing by weight 55% or less of silicon"
+silicon,722510,"Flat rolled silicon-electrical steel, width >600mm"
+silicon,722511,"Steel, alloy; flat-rolled, width 600mm or more, of silicon-electrical steel, grain-oriented"
+silicon,722519,"Steel, alloy; flat-rolled, width 600mm or more, of silicon-electrical steel, (other than grain-oriented)"
+silicon,722610,"Flat rolled silicon-electrical steel, <600mm wide"
+silicon,722611,"Steel, alloy; flat-rolled, width less than 600mm, of silicon-electrical steel, grain-oriented"
+silicon,722619,"Steel, alloy; flat-rolled, width less than 600mm, of silicon-electrical steel, other than grain-oriented"
+silicon,722691,"Steel, alloy; flat-rolled, width less than 600mm, (excluding silicon-electrical or high speed steel), hot-rolled"
+silicon,722692,"Steel, alloy; flat-rolled, width less than 600mm, (excluding silicon-electrical or high speed steel), cold-rolled"
+magnesium,251910,Magnesium carbonate (magnesite); natural
+magnesium,251990,"Magnesia, fused or dead-burned (sintered); whether or not containing small quantities of other oxides added before sintering, other magnesium oxide, whether or not pure, (not natural magnesium carbonate)"
+magnesium,253020,"Kieserite, epsomite (natural magnesium sulphates)"
+magnesium,281610,Hydroxide and peroxide of magnesium
+magnesium,282731,Chlorides; of magnesium
+magnesium,282739,"Chlorides; other than of ammonium, calcium, magnesium, aluminium and nickel"
+magnesium,283321,Sulphates; of magnesium
+magnesium,681210,Fabricated asbestos fibres; mixtures with a basis of asbestos or with a basis of asbestos and magnesium carbonate
+magnesium,810411,"Magnesium; unwrought, containing at least 99.8% by weight of magnesium"
+magnesium,810419,"Magnesium; unwrought, containing less than 99.8% by weight of magnesium"
+magnesium,810420,Magnesium; waste and scrap
+magnesium,810430,"Magnesium; raspings, turnings and granules, graded according to size, powders"
+magnesium,810490,Magnesium; articles n.e.c. in heading no. 8104
