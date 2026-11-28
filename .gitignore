@@ -1,0 +1,9 @@
+# never commit secrets
+secrets/
+.env
+.obsidian/
+.ipynb_checkpoints/
+data/raw/flatfile_eu-ic-io_*.csv
+data/raw/*.pdf
+
+.DS_Store
